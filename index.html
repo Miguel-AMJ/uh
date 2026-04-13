@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutBet - Site de Apostas de Futebol</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>FutBet</h1>
+      <p>Aposte nos seus jogos de futebol favoritos</p>
+    </div>
+    <nav>
+      <a href="#eventos">Eventos</a>
+      <a href="#carrinho">Carrinho</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h2>Monte sua aposta e viva a emoção do futebol</h2>
+        <p>Confira os jogos de hoje, selecione as odds e acompanhe seu bilhete em tempo real.</p>
+        <button onclick="scrollToSection('eventos')">Ver jogos</button>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1517777170476-2ef1923d2059?auto=format&fit=crop&w=1200&q=80" alt="Futebol" />
+      </div>
+    </section>
+
+    <section id="eventos" class="eventos">
+      <div class="section-header">
+        <h2>Jogos disponíveis</h2>
+        <p>Escolha seus palpites entre as partidas do dia.</p>
+      </div>
+      <div class="cards" id="matchCards"></div>
+    </section>
+
+    <aside id="carrinho" class="cart">
+      <h2>Seu bilhete</h2>
+      <div id="betSlip" class="bet-slip">
+        <p class="empty">Nenhuma aposta selecionada ainda.</p>
+      </div>
+      <div class="summary">
+        <p>Total de seleções: <span id="selectionCount">0</span></p>
+        <p>Retorno estimado: <strong>R$ <span id="estimatedReturn">0,00</span></strong></p>
+        <button id="clearButton" class="secondary" onclick="clearBetSlip()" disabled>Limpar bilhete</button>
+      </div>
+    </aside>
+
+    <section id="sobre" class="about">
+      <h2>Como funciona</h2>
+      <ul>
+        <li>Veja os jogos disponíveis e as odds.</li>
+        <li>Adicione suas apostas ao bilhete.</li>
+        <li>Confira o retorno estimado ao final.</li>
+      </ul>
+      <p>Este é um protótipo de site de apostas de futebol. As apostas demonstradas aqui são fictícias e devem ser usadas apenas como exemplo.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>FutBet © 2026 - Exemplo de site de apostas de futebol</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
